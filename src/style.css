@@ -150,3 +150,14 @@ img {
 
 /* End of Main section */
 /* Start of Footer section */
+
+footer {
+  color:#ffffff;
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+footer a{
+  color: #1db954;
+}
