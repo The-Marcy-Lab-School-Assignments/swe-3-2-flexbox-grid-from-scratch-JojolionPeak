@@ -6,7 +6,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  background-color: #1e1e1e;
+  /* background-color: #1e1e1e; */
 }
 
 ul {
@@ -15,6 +15,11 @@ ul {
 
 img {
   width: 120px;
+}
+
+body {
+  background-color: #1e1e1e;
+  font-family:  'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 /* Add your styles below */
@@ -67,21 +72,35 @@ h2 {
   border: 30px;
 }
 
+/* Playlist section */
+
 .playlist {
-  max-width: 1200px;;
+  max-width: 1200px;
   display: grid;
-  justify-content: space-between;
+  /* justify-content: space-between; */
   grid-template-columns: 1fr 1fr 1fr;
   gap: 15px;
 }
 
+.playlist-item {
+  background-color: #000000;
+  display: flex;
+  color: #ffffff;
+  font-weight: bold;
+  padding: 8px;
+}
+
 .playlist li {
   background-color: #000000;
+  display: flex;
 }
 
 .playlist figure {
   display:flex;
   background-color: #000000;
+  gap: 15px;
+  align-items: center;
+  border-radius: 8px;
 }
 
 .playlist figure img {
@@ -89,10 +108,45 @@ h2 {
   height:100px;
 }
 
-.playlist figure figcaption p{
+/* .playlist figure figcaption p{
   font-weight: bold;
   color:#ffffff;
+} */
+
+/* Album section */
+
+#Albums {
+  max-width: 1200px;
+  display:flex;
+  gap: 20px
 }
 
+#Albums li{
+  background-color: #000000;
+  padding: 15px;
+  width: 180px;
+  display: flex;
+  justify-content: center;
+}
+
+#Albums figure {
+  background-color: #000000;
+  border-radius: 8px;
+}
+
+img {
+  border-radius: 4px;
+}
+/*
+#Albums img {
+  align-items: center;
+  justify-content: center;
+} */
+
+#Albums p{
+  color: #ffffff;
+  font-weight: bold;
+}
 
 /* End of Main section */
+/* Start of Footer section */
